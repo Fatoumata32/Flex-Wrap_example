@@ -1,16 +1,15 @@
-# flex_wrap_example
+# Flex & Wrap Shopping Example
 
-A new Flutter project.
+A simple Flutter shopping interface demonstrating how to use **Flex** and **Wrap** widgets for responsive layouts.
 
-## Getting Started
+---
 
-This project is a starting point for a Flutter application.
+## Widget Description
+This app showcases a product banner with a flexible layout and a responsive category list using a wrap layout for a clean and adaptive UI.
 
-A few resources to get you started if this is your first Flutter project:
+---
 
-- [Lab: Write your first Flutter app](https://docs.flutter.dev/get-started/codelab)
-- [Cookbook: Useful Flutter samples](https://docs.flutter.dev/cookbook)
-
-For help getting started with Flutter development, view the
-[online documentation](https://docs.flutter.dev/), which offers tutorials,
-samples, guidance on mobile development, and a full API reference.
+## How to Run
+1. Make sure you have Flutter installed.
+2. Clone this repository:
+   git clone https://github.com/Fatoumata32/Flex-Wrap_example.git
